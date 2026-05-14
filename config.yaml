@@ -1,0 +1,18 @@
+# DFedRD Configuration
+dataset: "cifar10"          # "mnist", "cifar10", "cifar100"
+num_clients: 20
+neighbors_per_client: 4     # 2,4,6,8
+alpha: 0.001                # representation alignment weight
+learning_rate: 0.01
+momentum: 0.9
+weight_decay: 0.0001
+local_epochs: 5
+batch_size: 64
+rounds: 200
+data_dir: "./data"
+results_dir: "./results"
+device: "cuda"              # "cuda" or "cpu"
+seed: 42
+
+# Non-IID partition
+dirichlet_alpha: 0.5        # concentration parameter (smaller = more heterogeneous)
